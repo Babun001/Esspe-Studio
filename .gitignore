@@ -1,0 +1,10 @@
+# test files from local API testing
+Esspe-studio-backend/*.pdf
+Esspe-studio-backend/test*.html
+Esspe-studio-backend/lh*.html
+Esspe-studio-backend/lh-margins.json
+Esspe-studio-backend/margins.json
+Esspe-studio-backend/sample.*
+Esspe-studio-backend/letterhead.*
+**/public/studio
+**/.env
