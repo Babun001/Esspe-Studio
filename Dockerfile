@@ -5,10 +5,9 @@
 ############################
 FROM node:22-alpine AS web
 WORKDIR /web
-# CHANGE the folder name below if yours differs (3 places)
-COPY esspesoft-studio-frontend/package.json esspesoft-studio-frontend/package-lock.json ./
+COPY Esspesoft-studio-frontend/package.json Esspesoft-studio-frontend/package-lock.json ./
 RUN npm ci
-COPY esspesoft-studio-frontend/ ./
+COPY Esspesoft-studio-frontend/ ./
 RUN npx vite build --outDir /web/dist --emptyOutDir
 
 ############################
